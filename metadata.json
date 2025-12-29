@@ -1,0 +1,7 @@
+{
+  "name": "RST POS - Smart Business Manager",
+  "description": "A modern, AI-powered point of sale and business management application with dashboard, inventory, transaction history, and business analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
